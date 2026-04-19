@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insurance Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Insurance Cost Predictor</h2>
+
+<form action="/predict" method="post">
+
+    Age: <input type="number" name="age" required><br><br>
+
+    BMI: <input type="number" step="0.1" name="bmi" required><br><br>
+
+    No of Children:
+<input type="number" name="no_of_childern" required><br><br>
+
+Gender:
+<select name="gender">
+    <option value="1">Female</option>
+    <option value="2">Male</option>
+</select><br><br>
+
+    Smoker:
+    <select name="smoker">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+    </select><br><br>
+
+    Region:
+    <select name="region">
+        <option value="4">Southeast</option>
+        <option value="3">Southwest</option>
+        <option value="2">Northeast</option>
+        <option value="1">Northwest</option>
+    </select><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
